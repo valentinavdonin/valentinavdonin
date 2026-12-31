@@ -3,7 +3,7 @@
 Full-Stack Developer — **Frontend & Backend** (`TypeScript`, `React`, `JavaScript`, `Node.js`, `Python`, `FastAPI`, `PostgreSQL`, `Linux`).
 I build browser apps, REST APIs, and lightweight systems tooling.
 
-Site: [valentinavdonin.github.io](https://valentinavdonin.github.io) · Live app: [Blackbar](https://valentinavdonin.github.io/blackbar/) · Telegram: [@valentin_06](https://t.me/valentin_06) · Email: [valentinavdonin531@gmail.com](mailto:valentinavdonin531@gmail.com) / [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru)
+Site: [fullstack.localhost.cc](https://fullstack.localhost.cc) · Live app: [Blackbar](https://valentinavdonin.github.io/blackbar/) · Telegram: [@valentin_06](https://t.me/valentin_06) · Email: [valentinavdonin531@gmail.com](mailto:valentinavdonin531@gmail.com) / [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru)
 
 ---
 
